@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<avalon>
+    <!--house form 视图-->
+    <record id="estate_property_offer_form_view" service="base.action.view">
+        <field name="name">house offer form</field>
+        <field name="label">房屋报价</field>
+        <field name="viewMode">form</field>
+        <field name="ref_serviceId">estate.property.offer</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <row>
+                        <col>
+                            <field name="price"/>
+                            <field name="partner"/>
+                            <field name="status"/>
+                        </col>
+                    </row>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <!--house tree 列表视图-->
+    <record id="estate_property_offer_tree_view" service="base.action.view">
+        <field name="name">house offer list</field>
+        <field name="label">房屋报价</field>
+        <field name="viewMode">tree</field>
+        <field name="ref_serviceId">estate.property.offer</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="price"/>
+                <field name="partner"/>
+                <field name="status"/>
+            </tree>
+        </field>
+    </record>
+</avalon>

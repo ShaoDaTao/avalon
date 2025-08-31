@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<avalon>
+    <!--house form 视图-->
+    <record id="estate_property_form_view" service="base.action.view">
+        <field name="name">house form</field>
+        <field name="label">房屋</field>
+        <field name="viewMode">form</field>
+        <field name="ref_serviceId">estate.property</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <field name="name"/>
+                    <field name="tagIds"/>
+                    <row>
+                        <col>
+                            <field name="propertyTypeId"/>
+                            <field name="postcode"/>
+                            <field name="dateAvailability"/>
+                        </col>
+                        <col>
+                            <field name="expectedPrice"/>
+                            <field name="sellingPrice"/>
+                        </col>
+                    </row>
+                    <notebook>
+                        <page label="详细信息">
+                            <row>
+                                <col>
+                                    <field name="description"/>
+                                    <field name="bedrooms"/>
+                                    <field name="livingArea"/>
+                                    <field name="garage"/>
+                                    <field name="garden"/>
+                                    <field name="gardenArea"/>
+                                    <field name="gardenOrientation"/>
+                                </col>
+                            </row>
+                        </page>
+                        <page label="报价单">
+                            <field name="offerIds"/>
+                        </page>
+                        <page label="其他信息">
+                            <row>
+                                <col>
+                                    <field name="buyer"/>
+                                    <field name="seller"/>
+                                </col>
+                            </row>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <!--house tree 列表视图-->
+    <record id="estate_property_tree_view" service="base.action.view">
+        <field name="name">house list</field>
+        <field name="label">房屋</field>
+        <field name="viewMode">tree</field>
+        <field name="ref_serviceId">estate.property</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="name"/>
+                <field name="tagIds"/>
+                <field name="postcode"/>
+                <field name="bedrooms"/>
+                <field name="livingArea"/>
+                <field name="expectedPrice"/>
+                <field name="sellingPrice"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="estate_property_view_search" service="base.action.view">
+        <field name="name">estate property</field>
+        <field name="label">property查询</field>
+        <field name="viewMode">search</field>
+        <field name="ref_serviceId">estate.property</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/> <!--String字段 使用like条件-->
+                <field name="postcode"/>
+                <field name="expectedPrice"/>
+                <field name="bedrooms"/>
+            </search>
+        </field>
+    </record>
+
+    <!--house窗口-->
+    <record id="estate_property_action" service="base.action.window">
+        <field name="name">estate property</field>
+        <field name="label">房屋信息</field>
+        <field name="viewMode">tree</field>
+        <field name="ref_serviceId">estate.property</field>
+    </record>
+</avalon>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<avalon>
+    <!-- project.state 默认状态 -->
+    <record id="project_state_new" service="project.state">
+        <field name="name">新建</field>
+        <field name="textColor">#1f2937</field>
+        <field name="bgColor">#e5e7eb</field>
+    </record>
+
+    <record id="project_state_process" service="project.state">
+        <field name="name">进行中</field>
+        <field name="textColor">#1d4ed8</field>
+        <field name="bgColor">#dbeafe</field>
+    </record>
+
+    <record id="project_state_success" service="project.state">
+        <field name="name">完成</field>
+        <field name="textColor">#047857</field>
+        <field name="bgColor">#d1fae5</field>
+    </record>
+
+    <record id="project_state_pause" service="project.state">
+        <field name="name">暂停</field>
+        <field name="textColor">#b45309</field>
+        <field name="bgColor">#fef3c7</field>
+    </record>
+</avalon> 

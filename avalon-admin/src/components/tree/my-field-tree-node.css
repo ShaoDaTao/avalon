@@ -1,0 +1,16 @@
+/**
+ * @author lwlianghehe@gmail.com
+ * @date 2024/12/12 23:47
+ */
+
+.node-item {
+    @apply cursor-pointer;
+}
+
+.node-item:hover {
+    @apply bg-primary-light-9
+}
+
+.node-item:hover div {
+    @apply bg-primary-light-9
+}

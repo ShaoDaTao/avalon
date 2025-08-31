@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<avalon>
+    <!-- project.member 表单视图 -->
+    <record id="project_member_view_form" service="base.action.view">
+        <field name="name">project member view form</field>
+        <field name="label">项目成员</field>
+        <field name="viewMode">form</field>
+        <field name="ref_serviceId">project.member</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <row>
+                        <col>
+                            <field name="name"/>
+                        </col>
+                        <col>
+                            <field name="role"/>
+                        </col>
+                    </row>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <!-- project.member 树视图 -->
+    <record id="project_member_view_tree" service="base.action.view">
+        <field name="name">project member view tree</field>
+        <field name="label">项目成员</field>
+        <field name="viewMode">tree</field>
+        <field name="ref_serviceId">project.member</field>
+        <field name="arch" type="xml">
+            <tree editable="top">
+                <field name="name"/>
+                <field name="role"/>
+            </tree>
+        </field>
+    </record>
+
+    <!-- 打开 project.member 的窗口动作 -->
+    <record id="project_member_action" service="base.action.window">
+        <field name="name">member</field>
+        <field name="label">项目成员</field>
+        <field name="viewMode">tree</field>
+        <field name="ref_serviceId">project.member</field>
+    </record>
+</avalon> 

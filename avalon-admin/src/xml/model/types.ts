@@ -1,0 +1,1 @@
+export type ViewModeEnum = 'kanban' | 'search' | 'tree' | 'form' | 'xtree' | 'down' | 'report';

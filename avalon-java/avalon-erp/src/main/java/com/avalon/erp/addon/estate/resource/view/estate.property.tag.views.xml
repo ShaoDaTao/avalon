@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<avalon>
+    <!--house form 视图-->
+    <record id="estate_property_tag_form_view" service="base.action.view">
+        <field name="name">house tag form</field>
+        <field name="label">房屋标签</field>
+        <field name="viewMode">form</field>
+        <field name="ref_serviceId">estate.property.tag</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <row>
+                        <col>
+                            <field name="name"/>
+                        </col>
+                    </row>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <!--house tree 列表视图-->
+    <record id="estate_property_tag_tree_view" service="base.action.view">
+        <field name="name">house tag list</field>
+        <field name="label">房屋标签</field>
+        <field name="viewMode">tree</field>
+        <field name="ref_serviceId">estate.property.tag</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="name"/>
+            </tree>
+        </field>
+    </record>
+
+    <!--house窗口-->
+    <record id="estate_property_tag_action" service="base.action.window">
+        <field name="name">estate property tag</field>
+        <field name="label">房屋标签</field>
+        <field name="viewMode">tree</field>
+        <field name="ref_serviceId">estate.property.tag</field>
+    </record>
+</avalon>

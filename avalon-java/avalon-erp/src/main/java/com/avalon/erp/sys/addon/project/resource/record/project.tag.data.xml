@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<avalon>
+    <!-- project.tag 默认标签 -->
+    <record id="project_tag_bug" service="project.tag">
+        <field name="name">缺陷</field>
+        <field name="color">#ef4444</field>
+    </record>
+
+    <record id="project_tag_feature" service="project.tag">
+        <field name="name">功能</field>
+        <field name="color">#3b82f6</field>
+    </record>
+
+    <record id="project_tag_improvement" service="project.tag">
+        <field name="name">优化</field>
+        <field name="color">#10b981</field>
+    </record>
+
+    <record id="project_tag_requirement" service="project.tag">
+        <field name="name">需求</field>
+        <field name="color">#8b5cf6</field>
+    </record>
+
+    <record id="project_tag_design" service="project.tag">
+        <field name="name">设计</field>
+        <field name="color">#f59e0b</field>
+    </record>
+
+    <record id="project_tag_testing" service="project.tag">
+        <field name="name">测试</field>
+        <field name="color">#06b6d4</field>
+    </record>
+
+    <record id="project_tag_document" service="project.tag">
+        <field name="name">文档</field>
+        <field name="color">#64748b</field>
+    </record>
+</avalon> 

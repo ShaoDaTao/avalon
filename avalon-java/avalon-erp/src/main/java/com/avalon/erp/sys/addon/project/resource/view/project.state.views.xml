@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<avalon>
+    <!-- project.state 表单视图 -->
+    <record id="project_state_view_form" service="base.action.view">
+        <field name="name">project state view form</field>
+        <field name="label">状态</field>
+        <field name="viewMode">form</field>
+        <field name="ref_serviceId">project.state</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <row>
+                        <col>
+                            <field name="name"/>
+                            <field name="textColor" widget="color"/>
+                            <field name="bgColor" widget="color"/>
+                            <field name="icon"/>
+                        </col>
+                    </row>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <!-- project.state 树视图 -->
+    <record id="project_state_view_tree" service="base.action.view">
+        <field name="name">project state view tree</field>
+        <field name="label">状态</field>
+        <field name="viewMode">tree</field>
+        <field name="ref_serviceId">project.state</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="name"/>
+                <field name="textColor" widget="color"/>
+                <field name="bgColor" widget="color"/>
+                <field name="icon"/>
+            </tree>
+        </field>
+    </record>
+
+    <!-- 打开 project.state 的窗口动作 -->
+    <record id="project_state_action" service="base.action.window">
+        <field name="name">state</field>
+        <field name="label">状态</field>
+        <field name="viewMode">tree</field>
+        <field name="ref_serviceId">project.state</field>
+    </record>
+</avalon> 

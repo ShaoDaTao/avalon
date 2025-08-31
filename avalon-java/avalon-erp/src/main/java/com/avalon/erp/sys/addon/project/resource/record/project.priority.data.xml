@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<avalon>
+    <!-- project.priority 默认优先级 -->
+    <record id="project_priority_low" service="project.priority">
+        <field name="name">低</field>
+        <field name="sequence">10</field>
+        <field name="textColor">#065f46</field>
+        <field name="bgColor">#d1fae5</field>
+    </record>
+
+    <record id="project_priority_middle" service="project.priority">
+        <field name="name">中</field>
+        <field name="sequence">20</field>
+        <field name="textColor">#92400e</field>
+        <field name="bgColor">#fef3c7</field>
+    </record>
+
+    <record id="project_priority_high" service="project.priority">
+        <field name="name">高</field>
+        <field name="sequence">30</field>
+        <field name="textColor">#b45309</field>
+        <field name="bgColor">#ffedd5</field>
+    </record>
+
+    <record id="project_priority_urgent" service="project.priority">
+        <field name="name">紧急</field>
+        <field name="sequence">40</field>
+        <field name="textColor">#991b1b</field>
+        <field name="bgColor">#fee2e2</field>
+    </record>
+</avalon> 
